@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans JP", system-ui, sans-serif;
+  --color-surface: #fafaf9;
+  --color-border: #e8e5e0;
+  --color-text: #1c1917;
+  --color-muted: #a8a29e;
+  --color-accent: #292524;
+  --color-done: #d6d3d1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
